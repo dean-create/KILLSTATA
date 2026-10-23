@@ -1,0 +1,39 @@
+- main [ref=f2e3]:
+  - complementary "研究工作区" [ref=f2e4]:
+    - strong [ref=f2e6]: KillStata
+    - button "新对话" [ref=f2e7] [cursor=pointer]
+    - navigation "研究工作区" [ref=f2e10]:
+      - generic [ref=f2e11]:
+        - generic [ref=f2e12]: 工作区
+        - generic [ref=f2e13]:
+          - button "筛选研究" [ref=f2e14] [cursor=pointer]
+          - button "添加本地工作区" [ref=f2e18] [cursor=pointer]
+      - button "选择本地工作区" [ref=f2e21] [cursor=pointer]: 添加本地工作区
+    - region "最近研究"
+    - button "设置" [ref=f2e24] [cursor=pointer]
+  - status "分析核心就绪" [ref=f2e30]
+  - log "分析对话" [ref=f2e31]:
+    - generic [ref=f2e32]:
+      - heading "开始一项研究" [level=1] [ref=f2e33]
+      - paragraph [ref=f2e34]: 选择数据，或从一个问题开始。
+      - group "研究问题起步" [ref=f2e36]:
+        - button "政策前后变化" [ref=f2e37] [cursor=pointer]:
+          - generic [ref=f2e41]: 比较实施前后的结果差异
+        - button "处理效应比较" [ref=f2e42] [cursor=pointer]:
+          - generic [ref=f2e46]: 估计处理对结果的影响
+        - button "变量关系探索" [ref=f2e47] [cursor=pointer]:
+          - generic [ref=f2e51]: 识别核心变量间的关联
+  - generic [ref=f2e53]:
+    - generic [ref=f2e54]:
+      - group "输入操作" [ref=f2e55]:
+        - button "选择数据文件" [ref=f2e56] [cursor=pointer]
+      - textbox "研究问题" [active] [ref=f2e59]:
+        - /placeholder: 描述研究问题…（可 / 选命令、@ 引用工作区文件）
+      - button "发送" [disabled] [ref=f2e60]
+    - group "会话策略" [ref=f2e63]:
+      - button "工具授权：工作区读写" [ref=f2e65] [cursor=pointer]:
+        - generic [ref=f2e68]: 工作区读写
+      - button "模型 deepseek-v4-flash" [ref=f2e71] [cursor=pointer]:
+        - generic [ref=f2e72]: deepseek-v4-flash
+      - button "推理等级 默认" [ref=f2e76] [cursor=pointer]:
+        - generic [ref=f2e77]: 默认

@@ -1,0 +1,79 @@
+- main [ref=e3]:
+  - complementary "研究工作区" [ref=e4]:
+    - strong [ref=e6]: KillStata
+    - button "新对话" [ref=e7] [cursor=pointer]
+    - navigation "研究工作区" [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: 工作区
+        - generic [ref=e13]:
+          - button "筛选研究" [ref=e14] [cursor=pointer]
+          - button "添加本地工作区" [ref=e18] [cursor=pointer]
+      - button "切换工作区：fake-core-study" [ref=e107] [cursor=pointer]:
+        - generic [ref=e108]: fake-core-study
+        - generic [ref=e111]: 1 项研究
+      - status "当前工作区：fake-core-study" [ref=e85]:
+        - strong [ref=e86]: fake-core-study
+        - generic [ref=e87]:
+          - button "更换本地工作区" [ref=e88] [cursor=pointer]: 更换
+          - button "清除本地工作区" [ref=e89] [cursor=pointer]: 清除
+    - region "最近研究" [ref=e112]:
+      - searchbox "筛选最近研究" [ref=e114]
+      - button "打开研究：估计处理效应" [ref=e115] [cursor=pointer]:
+        - generic [ref=e116]: 估计处理效应
+        - generic [ref=e120]:
+          - generic [ref=e121]: 研究信息已记录
+          - generic [ref=e122]: ·
+          - generic [ref=e123]: panel.csv
+        - generic [ref=e124]: 数据：panel.csv；状态：研究信息已记录
+    - button "设置" [ref=e24] [cursor=pointer]
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - status "分析核心就绪" [ref=e30]
+      - generic "估计处理效应" [ref=e125]
+    - status "当前研究上下文：工作区 fake-core-study；数据 panel.csv" [ref=e98]:
+      - generic [ref=e91]:
+        - generic [ref=e92]: 工作区
+        - strong [ref=e93]: fake-core-study
+      - generic [aria-hidden] [ref=e94]: /
+      - generic [ref=e95]:
+        - generic [ref=e96]: 数据
+        - strong [ref=e97]: panel.csv
+  - log "分析对话" [ref=e31]:
+    - listitem [ref=e126]:
+      - generic [ref=e127]:
+        - generic [ref=e128]: panel.csv
+        - paragraph [ref=e130]: 估计处理效应
+    - listitem [ref=e131]:
+      - generic [ref=e132]:
+        - group [ref=e133]:
+          - generic "展开思考过程" [ref=e134] [cursor=pointer]
+        - region "结果文档" [ref=e135]:
+          - paragraph [ref=e136]: 已读取所选数据，正在确认结果变量。
+  - region "选择结果变量" [ref=e138]:
+    - generic [ref=e139]:
+      - paragraph [ref=e140]: 分析需要你的确认
+      - heading "选择结果变量" [level=2] [ref=e141]
+      - paragraph [ref=e142]: 结果变量是哪一列？
+      - radiogroup "可选答案" [ref=e143]:
+        - button "outcome" [ref=e144] [cursor=pointer]:
+          - generic [ref=e145]: A
+          - strong [ref=e147]: outcome
+    - generic [ref=e148]:
+      - button "拒绝并停止" [ref=e149] [cursor=pointer]
+      - button "继续分析" [disabled] [ref=e150]
+  - generic [ref=e53]:
+    - generic [ref=e54]:
+      - group "输入操作" [ref=e55]:
+        - status "已选择数据文件" [ref=e101]:
+          - generic [ref=e103]: panel.csv
+          - button "移除数据文件" [disabled] [ref=e104]
+      - textbox "研究问题" [disabled] [ref=e59]:
+        - /placeholder: 分析进行中…
+      - button "停止分析" [ref=e151] [cursor=pointer]
+    - group "会话策略" [ref=e63]:
+      - button "工具授权：工作区读写" [disabled] [ref=e65]:
+        - generic [ref=e68]: 工作区读写
+      - button "模型 deepseek-v4-flash" [disabled] [ref=e71]:
+        - generic [ref=e72]: deepseek-v4-flash
+      - button "推理等级 默认" [disabled] [ref=e76]:
+        - generic [ref=e77]: 默认

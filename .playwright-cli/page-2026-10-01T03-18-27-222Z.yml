@@ -1,0 +1,85 @@
+- main [ref=f1e3]:
+  - complementary "研究工作区" [ref=f1e4]:
+    - strong [ref=f1e6]: KillStata
+    - button "新对话" [ref=f1e7] [cursor=pointer]
+    - navigation "研究工作区" [ref=f1e10]:
+      - generic [ref=f1e11]:
+        - generic [ref=f1e12]: 工作区
+        - generic [ref=f1e13]:
+          - button "筛选研究" [ref=f1e14] [cursor=pointer]
+          - button "添加本地工作区" [ref=f1e18] [cursor=pointer]
+      - button "选择本地工作区" [ref=f1e21] [cursor=pointer]: 添加本地工作区
+    - region "最近研究"
+    - button "设置" [ref=f1e24] [cursor=pointer]
+  - status "分析核心就绪" [ref=f1e30]
+  - log "分析对话" [ref=f1e31]:
+    - generic [ref=f1e32]:
+      - heading "开始一项研究" [level=1] [ref=f1e33]
+      - paragraph [ref=f1e34]: 选择数据，或从一个问题开始。
+      - group "研究问题起步" [ref=f1e36]:
+        - button "政策前后变化" [ref=f1e37] [cursor=pointer]:
+          - generic [ref=f1e41]: 比较实施前后的结果差异
+        - button "处理效应比较" [ref=f1e42] [cursor=pointer]:
+          - generic [ref=f1e46]: 估计处理对结果的影响
+        - button "变量关系探索" [ref=f1e47] [cursor=pointer]:
+          - generic [ref=f1e51]: 识别核心变量间的关联
+  - generic [ref=f1e53]:
+    - generic [ref=f1e54]:
+      - group "输入操作" [ref=f1e55]:
+        - button "选择数据文件" [ref=f1e56] [cursor=pointer]
+      - textbox "研究问题" [ref=f1e59]:
+        - /placeholder: 描述研究问题…（可 / 选命令、@ 引用工作区文件）
+      - button "发送" [disabled] [ref=f1e60]
+    - group "会话策略" [ref=f1e63]:
+      - button "工具授权：工作区读写" [ref=f1e65] [cursor=pointer]:
+        - generic [ref=f1e68]: 工作区读写
+      - button "模型 deepseek-v4-flash" [ref=f1e71] [cursor=pointer]:
+        - generic [ref=f1e72]: deepseek-v4-flash
+      - button "推理等级 默认" [ref=f1e76] [cursor=pointer]:
+        - generic [ref=f1e77]: 默认
+  - dialog "设置" [ref=f1e81]:
+    - generic [ref=f1e82]:
+      - heading "设置" [level=2] [ref=f1e83]
+      - generic [ref=f1e84]:
+        - button "打开配置文件" [ref=f1e85] [cursor=pointer]
+        - button "关闭设置" [active] [ref=f1e86] [cursor=pointer]
+    - generic [ref=f1e89]:
+      - navigation "设置分类" [ref=f1e90]:
+        - button "通用设置" [ref=f1e91] [cursor=pointer]
+        - button "模型管理" [ref=f1e94] [cursor=pointer]
+        - button "运行环境" [ref=f1e100] [cursor=pointer]
+      - generic [ref=f1e105]:
+        - heading "通用设置" [level=2] [ref=f1e106]
+        - region [ref=f1e107]:
+          - heading "外观" [level=3] [ref=f1e108]
+          - group "外观" [ref=f1e109]:
+            - button "浅色" [ref=f1e110] [cursor=pointer]
+            - button "跟随系统" [pressed] [ref=f1e115] [cursor=pointer]
+            - button "深色" [ref=f1e120] [cursor=pointer]
+        - region [ref=f1e124]:
+          - heading "快捷键" [level=3] [ref=f1e125]
+          - list [ref=f1e126]:
+            - listitem [ref=f1e127]:
+              - generic [ref=f1e128]: ⌘O
+              - generic [ref=f1e129]: 选择数据文件
+            - listitem [ref=f1e130]:
+              - generic [ref=f1e131]: ⌘,
+              - generic [ref=f1e132]: 打开设置
+            - listitem [ref=f1e133]:
+              - generic [ref=f1e134]: ⌘
+              - text: /
+              - generic [ref=f1e135]: Ctrl
+              - generic [ref=f1e136]: Enter
+              - generic [ref=f1e137]: 发送
+            - listitem [ref=f1e138]:
+              - generic [ref=f1e139]: /
+              - generic [ref=f1e140]: 调出命令面板
+        - region [ref=f1e141]:
+          - heading "研究历史" [level=3] [ref=f1e142]
+          - generic [ref=f1e143]:
+            - checkbox "保存研究历史" [ref=f1e144]
+            - text: 保存研究历史到本机
+          - paragraph [ref=f1e145]: 仅保存元数据（问题、文件名、状态），不保存原始文件。
+        - generic [ref=f1e146]:
+          - paragraph [ref=f1e147]: 数据复制到分析引擎，原始文件不会被修改。
+          - paragraph [ref=f1e148]: KillStata v0.1.0

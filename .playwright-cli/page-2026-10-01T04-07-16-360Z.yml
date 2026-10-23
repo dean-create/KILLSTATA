@@ -1,0 +1,91 @@
+- main [ref=e3]:
+  - complementary "研究工作区" [ref=e4]:
+    - strong [ref=e6]: KillStata
+    - button "新对话" [ref=e7] [cursor=pointer]
+    - navigation "研究工作区" [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: 工作区
+        - generic [ref=e13]:
+          - button "筛选研究" [ref=e14] [cursor=pointer]
+          - button "添加本地工作区" [ref=e18] [cursor=pointer]
+      - button "选择本地工作区" [ref=e21] [cursor=pointer]: 添加本地工作区
+    - region "最近研究"
+    - button "设置" [ref=e24] [cursor=pointer]
+  - status "分析核心就绪" [ref=e30]
+  - log "分析对话" [ref=e31]:
+    - generic [ref=e32]:
+      - heading "开始一项研究" [level=1] [ref=e33]
+      - paragraph [ref=e34]: 选择数据，或从一个问题开始。
+      - group "研究问题起步" [ref=e36]:
+        - button "政策前后变化" [ref=e37] [cursor=pointer]:
+          - generic [ref=e41]: 比较实施前后的结果差异
+        - button "处理效应比较" [ref=e42] [cursor=pointer]:
+          - generic [ref=e46]: 估计处理对结果的影响
+        - button "变量关系探索" [ref=e47] [cursor=pointer]:
+          - generic [ref=e51]: 识别核心变量间的关联
+  - generic [ref=e53]:
+    - generic [ref=e54]:
+      - group "输入操作" [ref=e55]:
+        - button "选择数据文件" [ref=e56] [cursor=pointer]
+      - textbox "研究问题" [ref=e59]:
+        - /placeholder: 描述研究问题…（可 / 选命令、@ 引用工作区文件）
+      - button "发送" [disabled] [ref=e60]
+    - group "会话策略" [ref=e63]:
+      - button "工具授权：工作区读写" [ref=e65] [cursor=pointer]:
+        - generic [ref=e68]: 工作区读写
+      - button "模型 deepseek-v4-flash" [ref=e71] [cursor=pointer]:
+        - generic [ref=e72]: deepseek-v4-flash
+      - button "推理等级 默认" [ref=e76] [cursor=pointer]:
+        - generic [ref=e77]: 默认
+  - dialog "设置" [ref=e81]:
+    - generic [ref=e82]:
+      - heading "设置" [level=2] [ref=e83]
+      - generic [ref=e84]:
+        - button "打开配置文件" [ref=e85] [cursor=pointer]
+        - button "关闭设置" [ref=e86] [cursor=pointer]
+    - generic [ref=e89]:
+      - navigation "设置分类" [ref=e90]:
+        - button "通用设置" [ref=e91] [cursor=pointer]
+        - button "模型管理" [ref=e94] [cursor=pointer]
+        - button "运行环境" [active] [ref=e100] [cursor=pointer]
+      - generic [ref=e105]:
+        - heading "运行环境" [level=2] [ref=e149]
+        - region [ref=e150]:
+          - heading "运行环境" [level=3] [ref=e151]
+          - button "检查本机环境" [ref=e152] [cursor=pointer]
+          - generic "计量分析 Python 依赖" [ref=e153]:
+            - region [ref=e154]:
+              - heading [level=4] [ref=e155]:
+                - button "核心回归 5 个包" [ref=e156] [cursor=pointer]:
+                  - generic [ref=e157]: 核心回归
+                  - generic [ref=e158]: 5 个包
+                  - generic [aria-hidden] [ref=e159]: ›
+            - region [ref=e160]:
+              - heading [level=4] [ref=e161]:
+                - button "专用计量方法 4 个包" [ref=e162] [cursor=pointer]:
+                  - generic [ref=e163]: 专用计量方法
+                  - generic [ref=e164]: 4 个包
+                  - generic [aria-hidden] [ref=e165]: ›
+            - region [ref=e166]:
+              - heading [level=4] [ref=e167]:
+                - button "数据预处理 1 个包" [ref=e168] [cursor=pointer]:
+                  - generic [ref=e169]: 数据预处理
+                  - generic [ref=e170]: 1 个包
+                  - generic [aria-hidden] [ref=e171]: ›
+            - region [ref=e172]:
+              - heading [level=4] [ref=e173]:
+                - button "数据读写 2 个包" [ref=e174] [cursor=pointer]:
+                  - generic [ref=e175]: 数据读写
+                  - generic [ref=e176]: 2 个包
+                  - generic [aria-hidden] [ref=e177]: ›
+            - region [ref=e178]:
+              - heading [level=4] [ref=e179]:
+                - button "CLI 预置能力 1 个包" [ref=e180] [cursor=pointer]:
+                  - generic [ref=e181]: CLI 预置能力
+                  - generic [ref=e182]: 1 个包
+                  - generic [aria-hidden] [ref=e183]: ›
+          - paragraph [ref=e184]: 缺少依赖时对应计量方法无法运行。
+          - status "运行环境提示" [ref=e185]:
+            - strong [ref=e186]: 无法读取本机运行环境
+            - paragraph [ref=e187]: 原因：桌面应用暂时无法从本机读取 Python 与分析依赖状态。
+            - paragraph [ref=e188]: 建议：请稍后重新检查本机环境。
