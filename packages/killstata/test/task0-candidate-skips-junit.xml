@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="32" assertions="0" failures="1" skipped="31" time="0.315836">
+  <testsuite name="test/drive/scripted-stable-method-compatibility.test.ts" file="test/drive/scripted-stable-method-compatibility.test.ts" tests="32" assertions="0" failures="1" skipped="31" time="0" hostname="ccpcdeMacBook-Air.local">
+    <testsuite name="真实数据的方法与数据兼容决策" file="test/drive/scripted-stable-method-compatibility.test.ts" line="621" tests="32" assertions="0" failures="1" skipped="31" time="0.002" hostname="ccpcdeMacBook-Air.local">
+      <testcase name="真实交错处理面板误用传统 DID 时先要求研究者决策，不执行估计或同批 OLS" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="629" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="官方 Card-Krueger 数据的 2×2 DID 计算经稳定工具链完整完成" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="699" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="真实 gf.xlsx 的完全共线 OLS 停在可解释的用户决策点，不执行估计或静默 OLS" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="762" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="二元因变量满足条件时完成真实 Logit 并交付概率尺度平均边际效应" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="817" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="真实 Logit 只留下进度提示时，TurnAssembler 用结构化摘要兜底" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="882" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="真实二元结果用 Probit 完成动态搜索、估计与潜变量尺度交付" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="920" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="连续因变量不能直接用于 Logit，阻断同批静默切换为 OLS" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="979" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="负值连续结果不能用于 Poisson/PPML，阻断同批静默切换" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1004" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="连续非负结果按 PPML 兼容 Poisson，而不被误判为必须整数计数" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1026" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="WLS 找不到真实权重列时作为用户决策停止，不自动构造权重或换 OLS" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1046" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="metafor BCG 研究的逆方差权重经稳定 WLS AgentLoop 完成" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1070" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="WLS 权重列误传后经用户确认在同一会话恢复真实估计" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1122" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="BCG 样本的零 WLS 权重在估计前要求用户决定并阻断同批 OLS" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1189" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="面板重复地区不能直接当成 PSM 独立单位，停在用户决策点" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1235" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="官方 NSW Dehejia-Wahba 样本经完整 AgentLoop 成功完成 PSM matching ATT" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1267" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="官方 NSW 样本经完整 AgentLoop 成功完成 PSM IPW Hájek ATE" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1331" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="官方 NSW 样本经完整 AgentLoop 成功完成 倾向得分回归调整 ATE" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1394" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="官方 NSW 样本经完整 AgentLoop 成功完成 AIPW 双重稳健 ATE" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1394" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="Angrist–Lavy 真实班级规模非完全服从规则时经模糊 RDD 稳定路由完成" classname="真实数据的方法与数据兼容决策" time="0.002828" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1448" assertions="0">
+        <failure type="AssertionError" />
+      </testcase>
+      <testcase name="官方 rdrobust Senate CSV 的歧义数值列在估计前形成明确用户决策" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1519" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="用户明确授权数值化 NA 缺失标记后，真实 RDD 经派生阶段恢复并完成" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1563" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="交错 DID 缺少相对时期列时不按数值模式自动构造" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1641" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="用户指定随机效应时完成真实估计并呈现 Hausman 建议，但不静默切换模型" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1677" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="面板方法的 entityVar 类型错误先返回字段 Schema 错误，模型修正后同会话恢复" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1729" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="面板随机效应缺少实体列时仍交由研究者指定，不让模型猜键" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1790" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="真实 did.xlsx 经 HDFE 稳定路由完成双向固定效应与地区聚类" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1825" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="先按用户指定筛选 2021 横截面，再用稳定工具链交付分位数路径" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1887" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="先按用户指定筛选 2021 横截面，再通过 RLM 交付 Huber 降权诊断" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="1955" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="官方 COUNT::badhealth 样本经稳定工具链完成负二项就诊次数分析" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="2013" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="负二项误用于真实连续结果时先询问，用户确认后同会话改走 PPML" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="2066" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="真实四模式出行选择按已选 alternative 构造一人一行后完成 MNL" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="2128" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="连续 Fair 结果误选 MNL 时请求决策并阻断同批静默 OLS" classname="真实数据的方法与数据兼容决策" time="0" file="test/drive/scripted-stable-method-compatibility.test.ts" line="2197" assertions="0">
+        <skipped />
+      </testcase>
+    </testsuite>
+  </testsuite>
+</testsuites>

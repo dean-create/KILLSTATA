@@ -1,0 +1,2 @@
+[      88ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:50223/favicon.ico:0
+[   31023ms] [ERROR] Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING @ http://127.0.0.1:50223/api/v2/runs/fake-session-1/events?workspaceId=0417455e-d527-46be-a2ae-befbe7fa3a89:0

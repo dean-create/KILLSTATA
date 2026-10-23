@@ -1,0 +1,70 @@
+- main [ref=f1e3]:
+  - complementary "研究工作区" [ref=f1e4]:
+    - strong [ref=f1e6]: KillStata
+    - button "新对话" [ref=f1e7] [cursor=pointer]
+    - navigation "研究工作区" [ref=f1e10]:
+      - generic [ref=f1e11]:
+        - generic [ref=f1e12]: 工作区
+        - generic [ref=f1e13]:
+          - button "筛选研究" [ref=f1e14] [cursor=pointer]
+          - button "添加本地工作区" [ref=f1e18] [cursor=pointer]
+      - button "选择本地工作区" [ref=f1e21] [cursor=pointer]: 添加本地工作区
+    - region "最近研究"
+    - button "设置" [ref=f1e24] [cursor=pointer]
+  - status "分析核心就绪" [ref=f1e30]
+  - log "分析对话" [ref=f1e31]:
+    - generic [ref=f1e32]:
+      - heading "开始一项研究" [level=1] [ref=f1e33]
+      - paragraph [ref=f1e34]: 选择数据，或从一个问题开始。
+      - group "研究问题起步" [ref=f1e36]:
+        - button "政策前后变化" [ref=f1e37] [cursor=pointer]:
+          - generic [ref=f1e41]: 比较实施前后的结果差异
+        - button "处理效应比较" [ref=f1e42] [cursor=pointer]:
+          - generic [ref=f1e46]: 估计处理对结果的影响
+        - button "变量关系探索" [ref=f1e47] [cursor=pointer]:
+          - generic [ref=f1e51]: 识别核心变量间的关联
+  - generic [ref=f1e53]:
+    - generic [ref=f1e54]:
+      - group "输入操作" [ref=f1e55]:
+        - button "选择数据文件" [ref=f1e56] [cursor=pointer]
+      - textbox "研究问题" [ref=f1e59]:
+        - /placeholder: 描述研究问题…（可 / 选命令、@ 引用工作区文件）
+      - button "发送" [disabled] [ref=f1e60]
+    - group "会话策略" [ref=f1e63]:
+      - button "工具授权：工作区读写" [ref=f1e65] [cursor=pointer]:
+        - generic [ref=f1e68]: 工作区读写
+      - button "模型 deepseek-v4-flash" [ref=f1e71] [cursor=pointer]:
+        - generic [ref=f1e72]: deepseek-v4-flash
+      - button "推理等级 默认" [ref=f1e76] [cursor=pointer]:
+        - generic [ref=f1e77]: 默认
+  - dialog "设置" [ref=f1e81]:
+    - generic [ref=f1e82]:
+      - heading "设置" [level=2] [ref=f1e83]
+      - generic [ref=f1e84]:
+        - button "打开配置文件" [ref=f1e85] [cursor=pointer]
+        - button "关闭设置" [ref=f1e86] [cursor=pointer]
+    - generic [ref=f1e89]:
+      - navigation "设置分类" [ref=f1e90]:
+        - button "通用设置" [ref=f1e91] [cursor=pointer]
+        - button "模型管理" [active] [ref=f1e94] [cursor=pointer]
+        - button "运行环境" [ref=f1e100] [cursor=pointer]
+      - region "模型管理" [ref=f1e149]:
+        - generic [ref=f1e150]:
+          - generic [ref=f1e151]:
+            - generic [ref=f1e152]:
+              - heading "模型管理" [level=2] [ref=f1e153]
+              - paragraph [ref=f1e154]: API Key 保存在 KillStata 本机用户数据目录的受限权限文件中，不会保存到浏览器。
+            - button "＋ 配置模型" [ref=f1e155] [cursor=pointer]
+          - region "当前默认模型" [ref=f1e156]:
+            - strong [ref=f1e157]: 默认模型
+            - generic [ref=f1e158]: Smoke profile · deepseek-v4-flash
+            - button "恢复内置 DeepSeek 默认" [ref=f1e159] [cursor=pointer]
+          - heading "已保存模型" [level=3] [ref=f1e160]
+          - article "Smoke profile · deepseek/deepseek-v4-flash" [ref=f1e162]:
+            - generic [ref=f1e163]:
+              - strong [ref=f1e164]: Smoke profile
+              - generic [ref=f1e165]: deepseek-v4-flash
+            - generic [ref=f1e166]:
+              - generic [ref=f1e167]: 默认模型
+              - button "编辑 Smoke profile · deepseek/deepseek-v4-flash" [ref=f1e168] [cursor=pointer]: 编辑
+              - button "移除 Smoke profile · deepseek/deepseek-v4-flash" [ref=f1e169] [cursor=pointer]: 移除

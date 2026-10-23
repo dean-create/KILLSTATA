@@ -1,0 +1,93 @@
+- main [ref=e3]:
+  - complementary "研究工作区" [ref=e4]:
+    - strong [ref=e6]: KillStata
+    - button "新对话" [ref=e7] [cursor=pointer]
+    - navigation "研究工作区" [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: 工作区
+        - generic [ref=e13]:
+          - button "筛选研究" [ref=e14] [cursor=pointer]
+          - button "添加本地工作区" [ref=e18] [cursor=pointer]
+      - button "选择本地工作区" [ref=e21] [cursor=pointer]: 添加本地工作区
+    - region "最近研究"
+    - button "设置" [ref=e24] [cursor=pointer]
+  - status "分析核心就绪" [ref=e30]
+  - log "分析对话" [ref=e31]:
+    - generic [ref=e32]:
+      - heading "开始一项研究" [level=1] [ref=e33]
+      - paragraph [ref=e34]: 选择数据，或从一个问题开始。
+      - group "研究问题起步" [ref=e36]:
+        - button "政策前后变化" [ref=e37] [cursor=pointer]:
+          - generic [ref=e41]: 比较实施前后的结果差异
+        - button "处理效应比较" [ref=e42] [cursor=pointer]:
+          - generic [ref=e46]: 估计处理对结果的影响
+        - button "变量关系探索" [ref=e47] [cursor=pointer]:
+          - generic [ref=e51]: 识别核心变量间的关联
+  - generic [ref=e53]:
+    - generic [ref=e54]:
+      - group "输入操作" [ref=e55]:
+        - button "选择数据文件" [ref=e56] [cursor=pointer]
+      - textbox "研究问题" [ref=e59]:
+        - /placeholder: 描述研究问题…（可 / 选命令、@ 引用工作区文件）
+      - button "发送" [disabled] [ref=e60]
+    - group "会话策略" [ref=e63]:
+      - button "工具授权：工作区读写" [ref=e65] [cursor=pointer]:
+        - generic [ref=e68]: 工作区读写
+      - button "模型 deepseek-v4-flash" [ref=e71] [cursor=pointer]:
+        - generic [ref=e72]: deepseek-v4-flash
+      - button "推理等级 默认" [ref=e76] [cursor=pointer]:
+        - generic [ref=e77]: 默认
+  - dialog "设置" [ref=e81]:
+    - generic [ref=e82]:
+      - heading "设置" [level=2] [ref=e83]
+      - generic [ref=e84]:
+        - button "打开配置文件" [ref=e85] [cursor=pointer]
+        - button "关闭设置" [ref=e86] [cursor=pointer]
+    - generic [ref=e89]:
+      - navigation "设置分类" [ref=e90]:
+        - button "通用设置" [ref=e91] [cursor=pointer]
+        - button "模型管理" [ref=e94] [cursor=pointer]
+        - button "运行环境" [ref=e100] [cursor=pointer]
+      - generic [ref=e105]:
+        - heading "运行环境" [level=2] [ref=e224]
+        - region [ref=e225]:
+          - heading "运行环境" [level=3] [ref=e226]
+          - paragraph [ref=e227]: Python 3.14.6 · /opt/homebrew/bin/python3 · 环境变量指定
+          - button "检查本机环境" [ref=e228] [cursor=pointer]
+          - generic [ref=e229]:
+            - paragraph [ref=e230]: 有 13 项分析依赖未安装或无法读取。
+            - paragraph [ref=e264]: 将通过当前 Python 安装产品固定维护的缺失依赖（共 13 项）。
+            - button "确认安装" [ref=e265] [cursor=pointer]
+            - button "取消" [ref=e266] [cursor=pointer]
+          - generic "计量分析 Python 依赖" [ref=e232]:
+            - region [ref=e233]:
+              - heading [level=4] [ref=e234]:
+                - button "核心回归 5 个包" [ref=e235] [cursor=pointer]:
+                  - generic [ref=e236]: 核心回归
+                  - generic [ref=e237]: 5 个包
+                  - generic [aria-hidden] [ref=e238]: ›
+            - region [ref=e239]:
+              - heading [level=4] [ref=e240]:
+                - button "专用计量方法 4 个包" [ref=e241] [cursor=pointer]:
+                  - generic [ref=e242]: 专用计量方法
+                  - generic [ref=e243]: 4 个包
+                  - generic [aria-hidden] [ref=e244]: ›
+            - region [ref=e245]:
+              - heading [level=4] [ref=e246]:
+                - button "数据预处理 1 个包" [ref=e247] [cursor=pointer]:
+                  - generic [ref=e248]: 数据预处理
+                  - generic [ref=e249]: 1 个包
+                  - generic [aria-hidden] [ref=e250]: ›
+            - region [ref=e251]:
+              - heading [level=4] [ref=e252]:
+                - button "数据读写 2 个包" [ref=e253] [cursor=pointer]:
+                  - generic [ref=e254]: 数据读写
+                  - generic [ref=e255]: 2 个包
+                  - generic [aria-hidden] [ref=e256]: ›
+            - region [ref=e257]:
+              - heading [level=4] [ref=e258]:
+                - button "CLI 预置能力 1 个包" [ref=e259] [cursor=pointer]:
+                  - generic [ref=e260]: CLI 预置能力
+                  - generic [ref=e261]: 1 个包
+                  - generic [aria-hidden] [ref=e262]: ›
+          - paragraph [ref=e263]: 缺少依赖时对应计量方法无法运行。

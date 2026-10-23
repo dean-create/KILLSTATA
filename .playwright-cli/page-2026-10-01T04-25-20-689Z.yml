@@ -1,0 +1,91 @@
+- main [ref=e3]:
+  - complementary "研究工作区" [ref=e4]:
+    - strong [ref=e6]: KillStata
+    - button "新对话" [ref=e7] [cursor=pointer]
+    - navigation "研究工作区" [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: 工作区
+        - generic [ref=e13]:
+          - button "筛选研究" [ref=e14] [cursor=pointer]
+          - button "添加本地工作区" [ref=e18] [cursor=pointer]
+      - button "选择本地工作区" [ref=e21] [cursor=pointer]: 添加本地工作区
+    - region "最近研究"
+    - button "设置" [ref=e24] [cursor=pointer]
+  - status "分析核心就绪" [ref=e30]
+  - log "分析对话" [ref=e31]:
+    - generic [ref=e32]:
+      - heading "开始一项研究" [level=1] [ref=e33]
+      - paragraph [ref=e34]: 选择数据，或从一个问题开始。
+      - group "研究问题起步" [ref=e36]:
+        - button "政策前后变化" [ref=e37] [cursor=pointer]:
+          - generic [ref=e41]: 比较实施前后的结果差异
+        - button "处理效应比较" [ref=e42] [cursor=pointer]:
+          - generic [ref=e46]: 估计处理对结果的影响
+        - button "变量关系探索" [ref=e47] [cursor=pointer]:
+          - generic [ref=e51]: 识别核心变量间的关联
+  - generic [ref=e53]:
+    - generic [ref=e54]:
+      - group "输入操作" [ref=e55]:
+        - button "选择数据文件" [ref=e56] [cursor=pointer]
+      - textbox "研究问题" [ref=e59]:
+        - /placeholder: 描述研究问题…（可 / 选命令、@ 引用工作区文件）
+      - button "发送" [disabled] [ref=e60]
+    - group "会话策略" [ref=e63]:
+      - button "工具授权：工作区读写" [ref=e65] [cursor=pointer]:
+        - generic [ref=e68]: 工作区读写
+      - button "模型 deepseek-v4-flash" [ref=e71] [cursor=pointer]:
+        - generic [ref=e72]: deepseek-v4-flash
+      - button "推理等级 默认" [ref=e76] [cursor=pointer]:
+        - generic [ref=e77]: 默认
+  - dialog "设置" [ref=e81]:
+    - generic [ref=e82]:
+      - heading "设置" [level=2] [ref=e83]
+      - generic [ref=e84]:
+        - button "打开配置文件" [ref=e85] [cursor=pointer]
+        - button "关闭设置" [ref=e86] [cursor=pointer]
+    - generic [ref=e89]:
+      - navigation "设置分类" [ref=e90]:
+        - button "通用设置" [ref=e91] [cursor=pointer]
+        - button "模型管理" [ref=e94] [cursor=pointer]
+        - button "运行环境" [ref=e100] [cursor=pointer]
+      - region "模型管理" [ref=e149]:
+        - generic [ref=e150]:
+          - generic [ref=e151]:
+            - generic [ref=e152]:
+              - heading "模型管理" [level=2] [ref=e153]
+              - paragraph [ref=e154]: API Key 保存在 KillStata 本机用户数据目录的受限权限文件中，不会保存到浏览器。
+            - button "＋ 配置模型" [active] [ref=e155] [cursor=pointer]
+          - region "当前默认模型" [ref=e156]:
+            - strong [ref=e157]: 默认模型
+            - generic [ref=e158]: DeepSeek · deepseek/deepseek-v4-flash
+          - heading "已保存模型" [level=3] [ref=e159]
+          - generic [ref=e160]:
+            - generic [aria-hidden] [ref=e161]: ◇
+            - strong [ref=e162]: 还没有配置模型
+            - generic [ref=e163]: 添加服务商模型后，可设为默认并与其他配置并行保留。
+        - dialog [ref=e165]:
+          - generic [ref=e166]:
+            - button "返回模型管理" [ref=e167] [cursor=pointer]
+            - heading "选择服务商协议" [level=3] [ref=e168]
+            - generic [ref=e169]: 选择接入类型后，再填写 API Key 并读取可用模型。
+          - generic [ref=e170]:
+            - button "选择 DeepSeek" [ref=e171] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e172]: D
+              - generic [ref=e173]:
+                - strong [ref=e174]: DeepSeek
+                - generic [ref=e175]: 内置 DeepSeek 对话与计量模型
+            - button "选择 OpenAI 兼容协议" [ref=e176] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e177]: ↔
+              - generic [ref=e178]:
+                - strong [ref=e179]: OpenAI 兼容协议
+                - generic [ref=e180]: 自定义兼容服务地址和 API Key
+            - button "选择 Anthropic" [ref=e181] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e182]: A
+              - generic [ref=e183]:
+                - strong [ref=e184]: Anthropic
+                - generic [ref=e185]: Anthropic 原生 Messages 协议
+            - button "选择 Google Gemini" [ref=e186] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e187]: G
+              - generic [ref=e188]:
+                - strong [ref=e189]: Google Gemini
+                - generic [ref=e190]: Gemini 原生 Generative Language 协议
